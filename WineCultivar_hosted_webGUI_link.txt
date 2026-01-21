@@ -1,0 +1,14 @@
+Name: Your Name
+Matric Number: Your Matric Number
+
+Machine Learning Algorithm Used:
+Random Forest Classifier
+
+Model Persistence Method:
+Joblib
+
+Live URL of Hosted Application:
+PASTE_YOUR_STREAMLIT_LINK_HERE
+
+GitHub Repository Link:
+PASTE_YOUR_GITHUB_LINK_HERE
